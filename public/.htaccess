@@ -1,0 +1,9 @@
+# Punto de entrada único: cualquier archivo/carpeta que no exista
+# físicamente se redirige a index.php (útil si en el futuro se
+# quieren URLs "bonitas" en vez de ?route=...).
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.*)$ index.php [QSA,L]
+</IfModule>
