@@ -32,11 +32,11 @@ require BASE_PATH . '/app/Views/layouts/header.php';
     </div>
     <div class="card-kpi">
         <span class="kpi-label">Cobranza del mes</span>
-        <span class="kpi-value">—</span>
+        <span class="kpi-value">S/ <?= number_format($kpis['cobranza_mes'], 2) ?></span>
     </div>
     <div class="card-kpi">
         <span class="kpi-label">Honorarios pendientes</span>
-        <span class="kpi-value">—</span>
+        <span class="kpi-value">S/ <?= number_format($kpis['honorarios_pendientes'], 2) ?></span>
     </div>
     <div class="card-kpi">
         <span class="kpi-label">Tareas del día</span>
@@ -46,7 +46,7 @@ require BASE_PATH . '/app/Views/layouts/header.php';
 
 <div class="panel">
     <h2>Próximos módulos</h2>
-    <p>Contabilidad, Planillas, Cobranza y Documentos se irán habilitando en las próximas fases.</p>
+    <p>Contabilidad y Planillas se irán habilitando en la próxima fase.</p>
 </div>
 
 <?php require BASE_PATH . '/app/Views/layouts/footer.php'; ?>

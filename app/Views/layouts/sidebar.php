@@ -22,11 +22,12 @@ $role = $currentUser['role'] ?? null;
         <a href="<?= APP_URL ?>/index.php?route=agenda" class="nav-item">Agenda</a>
         <a href="<?= APP_URL ?>/index.php?route=tareas" class="nav-item">Tareas</a>
 
+        <a href="<?= APP_URL ?>/index.php?route=cobranza" class="nav-item">Cobranza</a>
+
         <a href="#" class="nav-item disabled" title="Disponible en una próxima fase">Contabilidad <span class="badge">Próx.</span></a>
         <a href="#" class="nav-item disabled" title="Disponible en una próxima fase">Planillas <span class="badge">Próx.</span></a>
-        <a href="#" class="nav-item disabled" title="Disponible en una próxima fase">Cobranza <span class="badge">Próx.</span></a>
-        <a href="#" class="nav-item disabled" title="Disponible en una próxima fase">Documentos <span class="badge">Próx.</span></a>
-        <a href="#" class="nav-item disabled" title="Disponible en una próxima fase">Reportes <span class="badge">Próx.</span></a>
+        <a href="<?= APP_URL ?>/index.php?route=documentos" class="nav-item">Documentos</a>
+        <a href="<?= APP_URL ?>/index.php?route=reportes" class="nav-item">Reportes</a>
 
         <?php if (in_array($role, ['Administrador', 'Supervisor'], true)): ?>
             <div class="nav-section">Configuración</div>

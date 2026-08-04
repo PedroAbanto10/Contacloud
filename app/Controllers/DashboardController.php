@@ -15,6 +15,7 @@ use App\Middleware\AuthMiddleware;
 use App\Models\Cliente;
 use App\Models\Declaracion;
 use App\Models\Tarea;
+use App\Models\Factura;
 
 class DashboardController
 {
@@ -27,6 +28,8 @@ class DashboardController
             'declaraciones_pendientes'  => Declaracion::countPendientes(),
             'declaraciones_vencidas'    => Declaracion::countVencidas(),
             'tareas_hoy'                => Tarea::countHoy(),
+            'cobranza_mes'              => Factura::sumCobranzaMes(),
+            'honorarios_pendientes'     => Factura::sumHonorariosPendientes(),
         ];
 
         require BASE_PATH . '/app/Views/dashboard/index.php';

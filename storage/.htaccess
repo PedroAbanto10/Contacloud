@@ -1,0 +1,10 @@
+# Bloqueo extra: aunque esta carpeta ya está fuera de public/ (por lo
+# tanto no debería ser accesible desde el navegador), este archivo
+# es una segunda capa de seguridad en caso de una mala configuración
+# del hosting.
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Deny from all
+</IfModule>

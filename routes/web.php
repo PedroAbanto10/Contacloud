@@ -14,6 +14,9 @@ use App\Controllers\ClienteController;
 use App\Controllers\DeclaracionController;
 use App\Controllers\AgendaController;
 use App\Controllers\TareaController;
+use App\Controllers\FacturaController;
+use App\Controllers\DocumentoController;
+use App\Controllers\ReporteController;
 
 return [
     // Autenticación
@@ -64,8 +67,26 @@ return [
     'tareas.update' => [TareaController::class, 'update'],
     'tareas.delete' => [TareaController::class, 'delete'],
 
-    // ---- Próxima fase (Fase 3) ----
-    // 'contabilidad'  => [ContabilidadController::class, 'index'],
-    // 'cobranza'      => [CobranzaController::class, 'index'],
-    // 'documentos'    => [DocumentoController::class, 'index'],
+    // Cobranza (Fase 3)
+    'cobranza'        => [FacturaController::class, 'index'],
+    'cobranza.create' => [FacturaController::class, 'create'],
+    'cobranza.store'  => [FacturaController::class, 'store'],
+    'cobranza.edit'   => [FacturaController::class, 'edit'],
+    'cobranza.update' => [FacturaController::class, 'update'],
+    'cobranza.pagar'  => [FacturaController::class, 'pagar'],
+    'cobranza.delete' => [FacturaController::class, 'delete'],
+
+    // Documentos (Fase 3)
+    'documentos'          => [DocumentoController::class, 'index'],
+    'documentos.upload'   => [DocumentoController::class, 'upload'],
+    'documentos.download' => [DocumentoController::class, 'download'],
+    'documentos.delete'   => [DocumentoController::class, 'delete'],
+
+    // Reportes (Fase 3)
+    'reportes'        => [ReporteController::class, 'index'],
+    'reportes.export' => [ReporteController::class, 'export'],
+
+    // ---- Próxima fase (Fase 4) ----
+    // 'contabilidad' => [ContabilidadController::class, 'index'],
+    // 'planillas'    => [PlanillaController::class, 'index'],
 ];
